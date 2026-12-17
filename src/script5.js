@@ -68,7 +68,7 @@ const geometry3 = new THREE.PlaneGeometry(2, 2.3);
 
 for (let i = 0; i < 6; i++) {
     const image1Material = new THREE.MeshBasicMaterial({
-        map: textureLoader.load(`/images/${i}.jpeg`)
+        map: textureLoader.load(`./images/${i}.jpeg`)
     })
 
     const img = new THREE.Mesh(geometry3, image1Material)
@@ -192,7 +192,7 @@ let gltfdust = null
 let clickables = new THREE.Group()
 
 
-gltfLoader.load("/models/world_click/world_click_image.gltf", (gltf) => {
+gltfLoader.load("./models/world_click/world_click_image.gltf", (gltf) => {
     images = gltf.scene;
 
     images.position.y = -8
@@ -200,7 +200,7 @@ gltfLoader.load("/models/world_click/world_click_image.gltf", (gltf) => {
     // scene.add(images)
     images.children.forEach((child) => { clickables.add(child) })
 
-    gltfLoader.load("/models/world_click/world_click_video3.gltf", (gltf) => {
+    gltfLoader.load("./models/world_click/world_click_video3.gltf", (gltf) => {
         model2 = gltf.scene;
         //model2.color = new THREE.Color('red')
 
@@ -208,7 +208,7 @@ gltfLoader.load("/models/world_click/world_click_image.gltf", (gltf) => {
         model2.rotation.y = 120
         //scene.add(model2)
         const textureLoader = new THREE.TextureLoader()
-        const slate = textureLoader.load("/assets/slate.png")
+        const slate = textureLoader.load("./assets/slate.png")
         const material = new THREE.MeshStandardMaterial({
             map: slate
         })
@@ -224,13 +224,13 @@ gltfLoader.load("/models/world_click/world_click_image.gltf", (gltf) => {
         model2.children.forEach((child) => { child.rotation.y = Math.PI / 180 * 2 })
         model2.children.forEach((child) => { clickables.add(child) })
 
-        gltfLoader.load("/models/world_click/world_click_article.gltf", (gltf) => {
+        gltfLoader.load("./models/world_click/world_click_article.gltf", (gltf) => {
             model3 = gltf.scene;
 
             model3.position.y = -6
             model3.children.forEach((child) => { clickables.add(child) })
 
-            gltfLoader.load("/models/world_click/world_click_text.gltf", (gltf) => {
+            gltfLoader.load("./models/world_click/world_click_text.gltf", (gltf) => {
                 model4 = gltf.scene;
 
                 model4.position.y = -7
@@ -246,7 +246,7 @@ gltfLoader.load("/models/world_click/world_click_image.gltf", (gltf) => {
 
 
 //nonclick
-gltfLoader.load("/models/nonclickgltf/world_middle_nonclick_images.gltf", (gltf) => {
+gltfLoader.load("./models/nonclickgltf/world_middle_nonclick_images.gltf", (gltf) => {
     nonimages = gltf.scene;
 
     nonimages.position.y = -6
@@ -254,7 +254,7 @@ gltfLoader.load("/models/nonclickgltf/world_middle_nonclick_images.gltf", (gltf)
     scene.add(nonimages)
 });
 
-gltfLoader.load("/models/nonclickgltf/world_middle_nonclick_text.gltf", (gltf) => {
+gltfLoader.load("./models/nonclickgltf/world_middle_nonclick_text.gltf", (gltf) => {
     nontext = gltf.scene;
 
     nontext.position.y = -7
@@ -262,7 +262,7 @@ gltfLoader.load("/models/nonclickgltf/world_middle_nonclick_text.gltf", (gltf) =
     scene.add(nontext)
 });
 
-gltfLoader.load("/models/nonclickgltf/world_middle_nonclick_articles.gltf", (gltf) => {
+gltfLoader.load("./models/nonclickgltf/world_middle_nonclick_articles.gltf", (gltf) => {
     nonarticles = gltf.scene;
 
     nonarticles.position.y = -7
@@ -431,13 +431,13 @@ const openPopup = (id) => {
     
     switch (contentCategory) {
         case 'im':
-            contents.innerHTML = `<img id="content-image" src="/clickables/image/${contentId}.jpg" alt="image" />`
+            contents.innerHTML = `<img id="content-image" src="./clickables/image/${contentId}.jpg" alt="image" />`
             break
         case 'ma':
         case 'vi':
             contents.innerHTML = `
             <div id="video-player">
-            <div id="content-video"><iframe id="video-frame" src="/loading.html" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
+            <div id="content-video"><iframe id="video-frame" src="./loading.html" frameborder="0" allow="autoplay; fullscreen; picture-in-picture" allowfullscreen></iframe></div><script src="https://player.vimeo.com/api/player.js"></script>
             </div>`
             const video = document.getElementById('video-frame')
             setTimeout(() => {
@@ -445,10 +445,10 @@ const openPopup = (id) => {
             }, 300)
             break
         case 'AD':
-            contents.innerHTML = `<img id="content-image" src="/clickables/text/${contentId}.jpg" alt="image" />`
+            contents.innerHTML = `<img id="content-image" src="./clickables/text/${contentId}.jpg" alt="image" />`
             break
         case 'ar':
-            contents.innerHTML = `<img id="content-image" src="/clickables/article/${contentId}.jpg" alt="image" />`
+            contents.innerHTML = `<img id="content-image" src="./clickables/article/${contentId}.jpg" alt="image" />`
             break
     }
     description.style.display = 'flex'
