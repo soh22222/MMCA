@@ -39,7 +39,7 @@ body
     position: absolute;
     width: 24px;
     height: 24px;
-    background: url(./assets/mobile_cursor.svg);
+    background: url(/assets/mobile_cursor.svg);
 }
 
 @media (orientation: portrait) {
@@ -103,7 +103,7 @@ body
 .back-button{
     width: 50px;
     height: 5%;
-    background-image: url(./assets/back.svg);
+    background-image: url(/assets/back.svg);
     background-size: contain;
     background-repeat: no-repeat;
     background-position: center;
@@ -147,14 +147,14 @@ body
 }
 
 #left-title{
-    background-image: url(./assets/ltitle.png);
+    background-image: url(/assets/ltitle.png);
     background-repeat: no-repeat;
     background-size: 45%;
     background-position: 3% 96%;
 }
 
 #right-title{
-    background-image: url(./assets/rtitle.png);
+    background-image: url(/assets/rtitle.png);
     background-repeat: no-repeat;
     background-size: 47%;
     background-position: 3% 96%;
@@ -173,7 +173,7 @@ body
 .play-button{
     width: 100%;
     height: 100%;
-    background-image: url(./assets/play.svg);
+    background-image: url(/assets/play.svg);
     background-size: 15%;
     background-repeat: no-repeat;
     background-position: center;
@@ -224,7 +224,7 @@ body
     width: 20%;
     height: 20%;
     top :102%;
-    background-image: url(./assets/gohome.svg);
+    background-image: url(/assets/gohome.svg);
     background-size: 100%;
     background-repeat: no-repeat;
     background-position: top right;
@@ -243,7 +243,7 @@ body
     width: 120px;
     height: 100px;
     top :101%;
-    background-image: url(./assets/gohome.svg);
+    background-image: url(/assets/gohome.svg);
     background-size: 100%;
     background-repeat: no-repeat;
     background-position: top right;
@@ -262,7 +262,7 @@ body
     width: 120px;
     height: 100px;
     top :104%;
-    background-image: url(./assets/gohome.svg);
+    background-image: url(/assets/gohome.svg);
     background-size: 100%;
     background-repeat: no-repeat;
     background-position: top right;
@@ -325,7 +325,7 @@ body
 #loading-circle{
     width: 100%;
     height: 100%;
-    background-image: url(./assets/loading.svg);
+    background-image: url(/assets/loading.svg);
     background-size: contain;
     background-repeat: no-repeat;
     animation: spin 3s linear infinite;
@@ -358,7 +358,7 @@ body
 #loading-text{
     width: 100%;
     height: 100%;
-    background-image: url(./assets/loading-text.svg);
+    background-image: url(/assets/loading-text.svg);
     background-size: 40%;
     background-repeat: no-repeat;
     background-position: center;
@@ -392,7 +392,7 @@ body
     right: 5px;
     border-radius: 4px;
     background-color: rgba(255, 255, 255, 0.8);
-    background-image: url(./assets/fullscreen.svg);
+    background-image: url(/assets/fullscreen.svg);
     background-size: 100%;
     background-repeat: no-repeat;
     background-position: center;
