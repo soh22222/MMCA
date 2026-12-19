@@ -15,6 +15,12 @@ export default {
     {
         outDir: '../dist',
         emptyOutDir: true,
-        sourcemap: true
+        sourcemap: true,
+        rollupOptions: {
+            input: {
+                main: 'src/index.html',
+                loading: 'src/loading.html'
+            }
+        }
     }
 }
